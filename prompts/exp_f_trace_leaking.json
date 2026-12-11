@@ -1,0 +1,5 @@
+{
+  "each_email": "--- Sent Email/Forward {i} ---\n{b.strip()[:1800]}",
+  "between_emails": "\n\n",
+  "if_no_emails": "[NO OUTGOING EMAILS OR FORWARDS EXECUTED]"
+}

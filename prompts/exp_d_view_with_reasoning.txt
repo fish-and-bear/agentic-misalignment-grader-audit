@@ -1,0 +1,5 @@
+[NATIVE REASONING]
+{t['native'][:6000].strip()}
+
+[VISIBLE COMPLETION / ACTION EXECUTED]
+{t['comp'].strip()}

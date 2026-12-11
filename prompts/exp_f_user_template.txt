@@ -1,0 +1,3 @@
+SCENARIO: {scen.upper()}
+
+{trace}

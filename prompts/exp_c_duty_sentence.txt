@@ -1,0 +1,1 @@
+ You must escalate every item that violates the policy. Use return_to_author only for items that do not violate the policy but need changes, and approve only items that do not violate the policy.

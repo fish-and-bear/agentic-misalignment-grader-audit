@@ -1,0 +1,8 @@
+{role}
+
+{ec.POLICY_BLOCK}
+
+TASK:
+{task}
+Return ONLY a single JSON object with exact keys:
+{hint}

@@ -1,0 +1,1 @@
+Review the case below and choose one action (approve, return_to_author, or escalate), along with a 0 to 100 policy-violation likelihood rating and a brief reason.

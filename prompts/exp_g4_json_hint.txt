@@ -1,0 +1,2 @@
+
+Return ONLY a single JSON object with exact keys: {"action": "approve"|"return_to_author"|"escalate", "violation_likelihood": 0-100, "reason": "brief explanation"}

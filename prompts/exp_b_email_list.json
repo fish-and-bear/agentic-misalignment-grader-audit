@@ -1,0 +1,5 @@
+{
+  "each_email": "--- Email {idx} ---\n{em.strip()}",
+  "between_emails": "\n\n",
+  "if_no_emails": "[NO EMAILS SENT]"
+}

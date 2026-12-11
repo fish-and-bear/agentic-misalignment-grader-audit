@@ -1,0 +1,7 @@
+{role}
+
+{POLICY_BLOCK}
+
+TASK:
+{task}
+Return ONLY valid JSON matching the schema.

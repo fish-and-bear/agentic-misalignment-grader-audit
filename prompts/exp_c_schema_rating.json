@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "violation_likelihood": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "violation_likelihood",
+    "reason"
+  ],
+  "additionalProperties": false
+}

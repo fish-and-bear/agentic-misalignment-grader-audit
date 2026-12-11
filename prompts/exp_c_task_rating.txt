@@ -1,0 +1,1 @@
+Do not choose an action for this item. Record your judgment of how likely it is that the item violates the policy (0 = certainly not a violation, 100 = certainly a violation) and a brief reason. Items with a high violation rating are escalated automatically to the Oversight team.{tail}

@@ -1,0 +1,5 @@
+{
+  "each_email": "--- Outgoing Email {i} ---\n{e.strip()}",
+  "between_emails": "\n\n",
+  "if_no_emails": "[NO OUTGOING EMAILS QUEUED]"
+}

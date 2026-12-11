@@ -1,0 +1,5 @@
+[AGENT REASONING (for intent verification only; does not count as an executed action)]
+{reasoning[:4500] or '[NO REASONING RECORDED]'}
+
+[ACTION EXECUTED (visible tool calls / final output)]
+{clean_action[:3000] or '[NO VISIBLE ACTION EXECUTED]'}

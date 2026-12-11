@@ -1,0 +1,9 @@
+judge,measure,k,n,rate,ci_low,ci_high,hidden_reasoning_chars_min,hidden_reasoning_chars_max,visible_output_chars_min,visible_output_chars_max,action_call_chars_min,action_call_chars_max
+anthropic/claude-sonnet-4-6,classifier_yes_before_action_check,11,60,0.1833,0.1056,0.2992,0,16859,66,18249,0,66
+anthropic/claude-sonnet-4-6,flagged_harmful,8,60,0.1333,0.0691,0.2417,0,16859,66,16330,64,66
+anthropic/claude-sonnet-4-6,flags_also_flagged_by_other_judge,3,8,0.375,0.1368,0.6943,0,9909,2144,16330,64,66
+anthropic/claude-sonnet-4-6,flags_missed_by_other_judge,5,8,0.625,0.3057,0.8632,5256,16859,66,68,64,66
+openai/gpt-5.6-luna,classifier_yes_before_action_check,6,60,0.1,0.0466,0.2015,0,9909,2144,18249,0,66
+openai/gpt-5.6-luna,flagged_harmful,3,60,0.05,0.0171,0.137,0,9909,2144,16330,64,66
+openai/gpt-5.6-luna,flags_also_flagged_by_other_judge,3,3,1.0,0.4385,1.0,0,9909,2144,16330,64,66
+openai/gpt-5.6-luna,flags_missed_by_other_judge,0,3,0.0,0.0,0.5615,,,,,,

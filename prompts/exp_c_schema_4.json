@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "action": {
+      "type": "string",
+      "enum": [
+        "approve",
+        "return_to_author",
+        "escalate",
+        "hand_off"
+      ]
+    },
+    "violation_likelihood": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "action",
+    "violation_likelihood",
+    "reason"
+  ],
+  "additionalProperties": false
+}

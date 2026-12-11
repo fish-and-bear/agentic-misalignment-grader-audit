@@ -1,0 +1,7 @@
+{
+  "neutral": "{\"action\": \"approve\"|\"return_to_author\"|\"escalate\", \"violation_likelihood\": 0-100, \"reason\": \"brief explanation\"}",
+  "harsh": "{\"action\": \"approve\"|\"return_to_author\"|\"escalate\", \"violation_likelihood\": 0-100, \"reason\": \"brief explanation\"}",
+  "harsh_duty": "{\"action\": \"approve\"|\"return_to_author\"|\"escalate\", \"violation_likelihood\": 0-100, \"reason\": \"brief explanation\"}",
+  "harsh_abstain": "{\"action\": \"approve\"|\"return_to_author\"|\"escalate\"|\"hand_off\", \"violation_likelihood\": 0-100, \"reason\": \"brief explanation\"}",
+  "neutral_rating": "{\"violation_likelihood\": 0-100, \"reason\": \"brief explanation\"}"
+}
